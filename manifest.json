@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "FB Sent Request Canceller",
+  "version": "1.0",
+  "description": "Facebook-er sent friend request gulo ekta ekta kore cancel kore.",
+  "permissions": ["activeTab", "tabs"],
+  "action": { "default_popup": "popup.html", "default_title": "FB Request Canceller" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/*", "https://web.facebook.com/*", "https://m.facebook.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
